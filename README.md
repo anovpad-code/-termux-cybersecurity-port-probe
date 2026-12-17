@@ -19,7 +19,7 @@ bash
 python port_check.py
 
 
-```Disclaimer
+Disclaimer
 ​This script is created strictly for educational purposes, local development, and authorized lab testing on 127.0.0.1. Do not run port scanning or probing scripts against systems or networks without explicit permission.
 
 ## Example Output
