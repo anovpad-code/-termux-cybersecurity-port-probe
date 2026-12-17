@@ -15,7 +15,7 @@ A lightweight Python TCP socket port checker designed for local loopback (`127.0
 
 Run with the default ports (`80`, `443`, `8080`, `8443`):
 
-```bash
+bash
 python port_check.py
 
 
